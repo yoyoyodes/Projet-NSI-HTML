@@ -1,0 +1,39 @@
+
+.nav {
+    background-color: rgb(59, 56, 209)  ;
+    border-bottom: 3px solid black;
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    display: inline-block;
+    font-size:medium;
+}
+
+.banner-image{
+    width: 100%;
+    height: auto;
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* espace entre les éléments */
+    background-color: rgb(59, 56, 209);
+}
+
+
+.body .h1{
+    font-size: 2em;
+    color: black;
+    text-align: center;
+}
+
+.body .h2{
+    font-size: 1.5em;
+    color: black;
+    text-align: center;
+}
